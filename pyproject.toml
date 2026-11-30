@@ -1,0 +1,16 @@
+[project]
+name = "discrete-math-epp"
+version = "0.1.0"
+description = "Test-driven Discrete Mathematics coding katas based on Susanna S. Epp (3rd Edition)"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]
+testpaths = ["."]
+python_files = ["test_*.py"]
