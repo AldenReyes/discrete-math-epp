@@ -26,8 +26,10 @@ discrete-math-epp/
 │   │   └── test_exercise.py   # Pytest suite (failing by default)
 │   └── ex02-logic-gates/
 ├── ch02-quantifiers/
+├── ch03-number-theory/
 ├── ch04-induction-invariants/
 ├── ch05-set-theory/
+├── ch06-counting/
 ├── ch07-functions/
 ├── ch08-recursion/
 ├── ch09-algorithm-efficiency/
